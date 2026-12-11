@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Jost', 'Futura', 'Century Gothic', sans-serif;
+    --font-sans: 'Jost', 'Futura', 'Century Gothic', sans-serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #1e2b1d;
+    background-color: #f7f5f0;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+}
